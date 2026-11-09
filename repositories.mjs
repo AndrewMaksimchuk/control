@@ -1,4 +1,5 @@
 export const repositories = [
+  "dtek-shutdown",
   "ts-to-html",
   "babel-plugin-transform-pipe-operator",
   "esbuild-plugin-cpp",
